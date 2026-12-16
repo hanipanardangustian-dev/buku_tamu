@@ -55,7 +55,5 @@ if (!$edit) {
     </form>
 </div>
 
-<p class="footer">Dibuat oleh Hanipan Ardan Gustian<br>hanipanhardangustian@gmail.com, Instagram hanipanardngus</p>
-
 </body>
 </html>
