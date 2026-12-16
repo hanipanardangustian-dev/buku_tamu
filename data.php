@@ -50,7 +50,7 @@ $data = mysqli_query($koneksi, "SELECT * FROM tamu ORDER BY id DESC");
     </table>
 </div>
 
-<p class="footer">Dibuat oleh Hanipan Ardan Gustian<br>hanipanhardangustian@gmail.com, Instagram hanipanardngus</p>
+
 
 </body>
 </html>
