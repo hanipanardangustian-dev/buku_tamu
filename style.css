@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e8f1fc;
+    max-width: 800px;
+    margin: auto;
+    padding: 15px;
+}
+h1 {
+    background: #1d5fbf;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    border-radius: 8px;
+}
+h2 { color: #1d5fbf; margin-top: 0; }
+.kotak {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+label { font-weight: bold; }
+input, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px;
+    margin: 5px 0 12px;
+    border: 1px solid #b5c7e0;
+    border-radius: 5px;
+}
+button, .edit {
+    background: #1d5fbf;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+.edit { background: #e68a00; display: inline-block; }
+.hapus { background: #d33a2f; }
+.form-hapus { display: inline; }
+table { width: 100%; border-collapse: collapse; }
+th { background: #1d5fbf; color: white; }
+th, td { border: 1px solid #ccd9ec; padding: 8px; text-align: left; }
+.footer { text-align: center; font-size: 13px; color: #555; }
+.tambah { background: #1e8e4a; color: white; padding: 8px 14px; border-radius: 5px; text-decoration: none; }
