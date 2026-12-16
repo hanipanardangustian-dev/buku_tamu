@@ -47,7 +47,5 @@ $edit = array('nama' => '', 'instansi' => '', 'no_hp' => '', 'keperluan' => '');
     </form>
 </div>
 
-<p class="footer">Dibuat oleh Hanipan Ardan Gustian<br>hanipanhardangustian@gmail.com, Instagram hanipanardngus</p>
-
 </body>
 </html>
